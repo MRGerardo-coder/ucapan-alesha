@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    
+    /* 1. Mengganti gradasi warna lama dengan foto Anda */
+    /* Ditambahkan efek linear-gradient (overlay hitam transparan 40%) agar teks di atasnya tetap terbaca jelas */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('foto\ alesha.jpg');
+    
+    /* 2. Mengatur agar ukuran foto proporsional memenuhi seluruh layar */
+    background-size: cover;
+    
+    /* 3. Memposisikan foto tepat di tengah-tengah layar */
+    background-position: center;
+    
+    /* 4. Mencegah gambar berulang (jika ukuran layar lebih besar dari resolusi gambar) */
+    background-repeat: no-repeat;
+    
+    /* Sisa kode di bawah ini tetap dipertahankan agar kartu berada di tengah */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    transform: scale(0.9);
+    transition: all 0.5s ease;
+}
+
+/* Efek saat kartu terbuka */
+.card.open {
+    transform: scale(1.05);
+    border: 2px solid #ff758c;
+}
+
+.icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+    transition: color 0.3s ease;
+}
+
+p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+button {
+    background: linear-gradient(to right, #ff758c 0%, #ff7eb3 100%);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 117, 140, 0.4);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 117, 140, 0.6);
+}
+
+/* Animasi memantul untuk ikon */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
